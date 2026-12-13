@@ -1,0 +1,14 @@
+server:
+  port: 5008
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/yt_airline_ancillary_db
+    username: root
+    password: Richa@123
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+  instance:
+    prefer-ip-address: true
