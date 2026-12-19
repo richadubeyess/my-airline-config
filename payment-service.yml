@@ -14,8 +14,8 @@ spring:
 
 razorpay:
   api:
-    key: rzp_test_SHbyIekhtpodFK
-    secret: ut6ntmC7D9z4D9sPGOO6Mzln
+    key: rzp_test_TxCa1SCl0QC0vH
+    secret: DEFrnIf36ToJzAfhb2mkxEat
 
   callback:
     base-url: http://localhost:5173
